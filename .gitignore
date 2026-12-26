@@ -1,0 +1,7 @@
+output/
+out/
+out2/
+__pycache__/
+*.pyc
+ribbon*.json
+transcripts.tar.gz
